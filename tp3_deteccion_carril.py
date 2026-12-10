@@ -13,9 +13,6 @@ Pipeline por frame:
        y suavizado temporal entre frames.
     8. Dibujo de las dos líneas del carril en AZUL y grabación del video.
 
-Uso:
-    python tp3_deteccion_carril.py              # procesa ambos videos y muestra ventanas
-    python tp3_deteccion_carril.py --sin-ventana  # idem, sin ventanas (solo consola + archivos)
 """
 
 import argparse
